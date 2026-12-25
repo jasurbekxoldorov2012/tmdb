@@ -1,11 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
+    <header class="header1">
+        <nav>
+            <ul>
+                <li>
+                    <img src="./img/image_652ba68c.jpg" alt="" class="tmdbIcon">
+                </li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">People</a></li>
+                <li><a href="#">Awards</a></li>
+                <li><a href="#">More</a></li>
+            </ul>
+            <ul>
+                <li class="plus">+</li>
+                <li><button id="enbtn">EN</button></li>
+                <li><i class="fa-solid fa-bell" style="color: rgb(255, 255, 255);"></i></li>
+                <li>
+                    <div id="profile">J</div>
+                </li>
+                <li><i class="fa-solid fa-magnifying-glass" style="color: rgb(1, 180, 228);"></i></li>
+            </ul>
+        </nav>
+        <br />
+    </header>
+    <header class="header2">
+        <nav class="nav2">
+            <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
+            <input type="text" id="inp" placeholder="Search for a movie, TV show, person ...">
+        </nav>
+    </header>
+    <div class="hero_slide"
+        style="background-image: image-set(url('https://media.themoviedb.org/t/p/w1920_and_h600_multi_faces_filter(duotone,00192f,00baff)/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg') 1x, url('https://media.themoviedb.org/t/p/w3840_and_h1200_multi_faces_filter(duotone,00192f,00baff)/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg') 2x);"
+        bis_skin_checked="1">
+        <h1>Welcome.</h1>
+        <h2>Millions of movies, TV shows and people to discover. Explore now.</h2>
+    </div>
+    <div id="trending">
+        <p>Trending</p>
+        <div id="trendingtopbtn"><button id="todaybtn">Today</button><button id="thisweekbtn">This Week</button></div>
+        <div id="trendfilms"><img
+                src="	https://media.themoviedb.org/t/p/w440_and_h660_face/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg" alt=""></div>
+    </div>
+    <script src="script.js"></script>
 </body>
+
 </html>

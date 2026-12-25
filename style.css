@@ -1,1 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
 
+body {
+    max-width: 1536px;
+}
+
+.header1 {
+    width: 100%;
+    height: 64px;
+    background-color: #0f2236;
+    padding: 18px 0;
+    display: flex;
+    height: 64px;
+    left: 0;
+    position: fixed;
+    top: 0;
+}
+
+.header2 {
+    width: 100%;
+    height: 44px;
+    background: #0c1622;
+    position: fixed;
+    top: 64px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tmdbIcon {
+    height: 40px;
+    left: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.nav2 {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+
+    li {
+        list-style: none;
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+    }
+}
+
+.plus {
+    font-size: 32px;
+    color: white;
+}
+
+#enbtn {
+    background: #0f2236;
+    background: none;
+    border-radius: 6px;
+    padding: 6px;
+    border: 1px solid white;
+    color: white;
+}
+
+#profile {
+    min-height: 32px;
+    min-width: 32px;
+    align-items: center;
+    color: white;
+    background: #0177d2;
+    border-radius: 50%;
+    display: flex;
+    height: 32px;
+    justify-content: center;
+    text-align: center;
+}
+
+#inp {
+    width: 1164px;
+    height: 44px;
+    background: #0c1622;
+    border: none;
+    outline: none;
+    color: grey;
+    font-size: 18px;
+}
+
+.hero_slide {
+    top: 108px;
+    width: 100%;
+    height: 100%;
+    max-width: 1536px;
+    max-height: 320px;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    z-index: -1;
+    padding: 170px 0px 0px 100px;
+
+    h1 {
+        font-size: 56px;
+        color: white;
+    }
+
+    h2 {
+        font-size: 30px;
+        color: white;
+        margin-top: 15px;
+    }
+}
+
+#trending {
+    width: 100%;
+    height: 100%;
+    margin-top: 428px;
+    padding: 20px 0px 20px 100px;
+    display: flex;
+    align-items: center;
+    background: #0c1622;
+    position: relative;
+
+    p {
+        font-size: 25px;
+        color: black;
+        margin-right: 15px;
+        color: white;
+    }
+
+    button {
+        padding: 8px 4px;
+    }
+}
+
+#todaybtn {
+    border-radius: 13px;
+    border: none;
+    background: #163250;
+    color: #75D6B0;
+    width: 70px;
+    text-align: center;
+    vertical-align: center;
+}
+
+#thisweekbtn {
+    border-radius: 0 13px 13px 0;
+    border: none;
+    background: none;
+    color: white;
+    width: 80px;
+}
+
+#trendingtopbtn {
+    border-radius: 13px;
+    border: 1px solid #5a7599;
+}
+
+#trendfilms {
+    width: 150px;
+}
